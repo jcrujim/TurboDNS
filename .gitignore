@@ -1,0 +1,17 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Keystores / local secrets
+*.jks
+*.keystore
+!debug.keystore
+
+# Keep compiled release APKs in releases/
+!releases/
+!releases/*.apk
